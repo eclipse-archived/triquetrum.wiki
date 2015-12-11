@@ -1,4 +1,4 @@
-![Triquetrum of Copernicus](images/TriquetrumOfCopernicus200x158.jpg)
+# Triquetrum - An actor oriented open platform for managing and executing scientific workflows.
 
 Triquetrum delivers an open platform for managing and executing scientific workflows. The goal of Triquetrum is to support a wide range of use cases, ranging from automated processes based on predefined models, to replaying ad-hoc research workflows recorded from a user's actions in a scientific workbench UI. It will allow to define and execute models from personal pipelines with a few steps to massive models with thousands of elements.
 
@@ -15,3 +15,6 @@ The integration of a workflow system in a platform for scientific software can b
 
 The implementation will be based on the [Ptolemy II](https://ptolemy.eecs.berkeley.edu/ptolemyII) framework from UC Berkeley.
 
+![Triquetrum of Copernicus](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/TriquetrumOfCopernicus200x158.jpg)  
+
+"The triquetrum (derived from the Latin tri- ["three"] and quetrum ["cornered"]) was the medieval name for an ancient astronomical instrument first described by Ptolemy (c. 90–c. 168) in the Almagest (V. 12" (Source: [Wikipedia](https://en.wikipedia.org/wiki/Triquetrum_%28astronomy%29)) Pictured is the Triquetrum of Copernicus from Meyers Großes Konversations-Lexikon 6. Auflage 1905–1909.  The name evokes the [model-view-controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern.
