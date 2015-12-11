@@ -1,4 +1,4 @@
-![Triquetrum of Copernicus](https://en.wikipedia.org/wiki/Triquetrum_%28astronomy%29#/media/File:Dreistab_00.jpg)
+![Triquetrum of Copernicus](images/TriquetrumOfCopernicus200x158.jpg)
 
 Triquetrum delivers an open platform for managing and executing scientific workflows. The goal of Triquetrum is to support a wide range of use cases, ranging from automated processes based on predefined models, to replaying ad-hoc research workflows recorded from a user's actions in a scientific workbench UI. It will allow to define and execute models from personal pipelines with a few steps to massive models with thousands of elements.
 
