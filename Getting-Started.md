@@ -75,7 +75,7 @@ The next step is to create a workflow:
 2. Select New -> Other
 ![Creating a Workspace](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedNewOther.png)
 
-3. In the Select a wizard dialog, open Worflows and select Triquetrum workflow model
+3. In the Select a wizard dialog, open Workflows and select Triquetrum workflow model
 ![Creating a Workspace](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedNewWorkflow.png)
 
 4. Click on Next
@@ -87,14 +87,18 @@ The next step is to create a workflow:
 
 
 ## Build and Run A Model
-1. Drag a Const, Discard and SDF director from the right side into the newDiagram pane:
+1. Drag a Const, Discard and SDF director from the right side into the newDiagram pane.
+
+2. Then drag from the Const output port to the Discard input port.
+
+3. Then click on the background of the diagram so that the relation changes from an orange dashed line to a blue solid line:
 ![The newDiagram tab](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedSimpleModel.png)
 
-2. Save the model
+4. Save the model
 
-3. Click the green run arrow in the upper left tool bar
+5. Click the green run arrow in the upper left tool bar
 
-4. Look in the Console tab of the Eclipse that was used to launch Triquetrum.  You should see lines that have the state of the ptolemy.actor.Manager, starting with ``STARTING``:
+6. Look in the Console tab of the Eclipse that was used to launch Triquetrum.  You should see lines that have the state of the ptolemy.actor.Manager, starting with ``STARTING``:
 
 ```
 2015-12-15 15:20:22,890 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (call:124) - Context 1d97dbcf-28e6-4fb6-abb0-3827c6408870 - Starting execution of model newDiagram
