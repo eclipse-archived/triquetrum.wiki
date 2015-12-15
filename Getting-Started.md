@@ -45,7 +45,6 @@ A dialog indicating that no problems were detected should come up.
 
 6. In the Triquetrum.product pane, Overview tab, under Testing, click on Launch an Eclipse Application.  The application should start up.
 ![Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedLaunchingTriquetrum.png)
-Under Mac OS X, if the application does not start up, see [[#NoClassSWTError | NoClassDefFoundError: org/eclipse/swt/SWTError]] for a possible solution.
 
 ## Running
 The Eclipse Application may show a welcome window, which you can close.
@@ -98,32 +97,20 @@ The next step is to create a workflow:
 4. Look in the Console tab of the Eclipse that was used to launch Triquetrum.  You should see lines that have the state of the ptolemy.actor.Manager, starting with ``STARTING``:
 
 ```
-2015-11-25 14:39:54,730 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (call:124) - Context 8467d411-396c-428e-9f29-3b5b76236064 - Starting execution of model newDiagram
-2015-11-25 14:39:54,730 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (managerStateChanged:275) - Context 8467d411-396c-428e-9f29-3b5b76236064 - Execution state change of model newDiagram : STARTING
-2015-11-25 14:39:54,749 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (managerStateChanged:275) - Context 8467d411-396c-428e-9f29-3b5b76236064 - Execution state change of model newDiagram : ACTIVE
-2015-11-25 14:39:54,750 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (managerStateChanged:275) - Context 8467d411-396c-428e-9f29-3b5b76236064 - Execution state change of model newDiagram : STOPPING
-2015-11-25 14:39:54,750 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (managerStateChanged:275) - Context 8467d411-396c-428e-9f29-3b5b76236064 - Execution state change of model newDiagram : IDLE
-21 ms. Memory: 570368K Free: 473118K (83%)
-2015-11-25 14:39:54,751 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (executionFinished:248) - Context 8467d411-396c-428e-9f29-3b5b76236064 - Execution finished of model newDiagram
+2015-12-15 15:20:22,890 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (call:124) - Context 1d97dbcf-28e6-4fb6-abb0-3827c6408870 - Starting execution of model newDiagram
+2015-12-15 15:20:22,890 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (managerStateChanged:275) - Context 1d97dbcf-28e6-4fb6-abb0-3827c6408870 - Execution state change of model newDiagram : STARTING
+2015-12-15 15:20:22,912 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (managerStateChanged:275) - Context 1d97dbcf-28e6-4fb6-abb0-3827c6408870 - Execution state change of model newDiagram : ACTIVE
+2015-12-15 15:20:22,912 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (managerStateChanged:275) - Context 1d97dbcf-28e6-4fb6-abb0-3827c6408870 - Execution state change of model newDiagram : STOPPING
+2015-12-15 15:20:22,913 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (managerStateChanged:275) - Context 1d97dbcf-28e6-4fb6-abb0-3827c6408870 - Execution state change of model newDiagram : IDLE
+23 ms. Memory: 530944K Free: 403671K (76%)
+2015-12-15 15:20:22,913 INFO [pool-1-thread-1]  executor.WorkflowExecutionTask (executionFinished:248) - Context 1d97dbcf-28e6-4fb6-abb0-3827c6408870 - Execution finished of model newDiagram
 ```
-
 
 ## Editing
 * To change the name of an actor, highlight the actor name in the model and type in a new name
-* To change a parameter, double click on the actor and select the parameter:\\
-%width=50pct%Attach:ErwinTreeTriqEditParameters.png \\
+* To change a parameter, double click on the actor and select the parameter:
+![The newDiagram tab](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqEditParameters.png)
 
-## Problems
-### NoClassDefFoundError: org/eclipse/swt/SWTError
-While starting the Eclipse Application, an error appeared in the console
-```java
-   Caused by: java.lang.NoClassDefFoundError: org/eclipse/swt/SWTError
-          at java.lang.Class.getDeclaredConstructors0(Native Method)
-             at java.lang.Class.privateGetDeclaredConstructors(Class.java:2671)
-             ```
+FIXME: It looks like the parameter values are not being saved?
 
-The solution is to:
 
-1. In the Triquetrum.product pane, click on the Dependencies tab.
-
-2. In the Plug-in Selection window, enter ``*.eclipse.swt``, select ``org.eclipse.swt.cocoa.macosx.x86_64``, then click on OK
