@@ -36,29 +36,29 @@ The build will show lots of errors.  Don't panic.
 3. In trig.target tab, Target Definition pane, click on Set as Target Platform.
 ![Set As Target Platform](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedSetTargetAsPlatform.png)
 
+4. Under org.eclipse.triquetrum.workflow.editor, click on Triquetrum.product
+![Set As Target Platform](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriquetrumProduct.png)
 
-4. Under org.eclipse.triquetrum.workflow.editor, click on Triquetrum.product\\
-%width=50pct%Attach:ErwinTreeTriquetrumProduct.png
-
-5. In the Triquetrum.product tab, click on the validate icon in the upper right.  The icon looks like a lined piece of paper with an check mark.\\
-%width=50pct%Attach:ErwinTreeValidate.png\\
+5. In the Triquetrum.product tab, click on the validate icon in the upper right.  The icon looks like a lined piece of paper with an check mark.
+[Validate the Triquetrum.product](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTreeValidate.png)
 A dialog indicating that no problems were detected should come up.
 
-6. In the Triquetrum.product pane, Overview tab, under Testing, click on Launch an Eclipse Application.  The application should start up. \\
+6. In the Triquetrum.product pane, Overview tab, under Testing, click on Launch an Eclipse Application.  The application should start up. 
+[Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedLaunchingTriquetrum.png)
 Under Mac OS X, if the application does not start up, see [[#NoClassSWTError | NoClassDefFoundError: org/eclipse/swt/SWTError]] for a possible solution.
 
 ## Running
 The Eclipse Application may show a welcome window, which you can close.
 You will then see a fresh Triquetrum window:
-%width=50pct%Attach:ErwinTreeTriqFirstWindow.png
+[Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqFirstWindow.png)
 
 ##Create a Workspace
 Triquetrum is based on a workspace model for projects, so first we create a workspace:
 
 1. Right click on the Project Explorer tab
 
-2. Select New -> Project -> General -> Project \\
-%width=50pct%Attach:ErwinTreeNewProject.png
+2. Select New -> Project -> General -> Project
+[Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqNewProject.png)
 
 3. Click on Next
 
@@ -73,26 +73,26 @@ The next step is to create a workflow:
 
 1. In the Package Explorer, right click on the newly created workspace
 
-2. Select New -> Other \\
-%width=50pct%Attach:ErwinTreeTriqNewOther.png
+2. Select New -> Other
+[Creating a Workspace](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedNewOther.png)
 
-3. In the Select a wizard dialog, open Worflows and select Triquetrum workflow model\\
-%width=50pct%Attach:ErwinTreeTriqNewWorkflow.png
+3. In the Select a wizard dialog, open Worflows and select Triquetrum workflow model
+[Creating a Workspace](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedNewWorkflow.png)
 
 4. Click on Next
 
 5. In the Diagram window, select the Diagram type of Triquetrum workflow (you may need to double click on Triquetrum workflow)
 
-6. In Triquetrum, a tab called newDiagram should appear: \\
-%width=50pct%Attach:ErwinTreeTriqNewDiagram.png
+6. In Triquetrum, a tab called newDiagram should appear:
+[A simple model](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqNewDiagram.png)
 
 ## Build and Run A Model
-1. Drag a Const, Discard and SDF director from the right side into the newDiagram pane: \\
-%width=50pct%Attach:ErwinTreeTriqSimpleModel.png
+1. Drag a Const, Discard and SDF director from the right side into the newDiagram pane and then drag from the output of the Const to the input of the Discard:
+[A simple model](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedSimpleModel.png)
 
-2. Save the model
+2. Save the model: File -> Save.
 
-3. Click the green run arrow in the upper left tool bar
+3. Click the green run arrow in the upper left tool bar.
 
 4. Look in the Console tab of the Eclipse that was used to launch Triquetrum.  You should see lines that have the state of the ptolemy.actor.Manager, starting with ``STARTING``: 
 
