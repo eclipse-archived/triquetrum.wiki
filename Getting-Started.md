@@ -28,12 +28,12 @@ Keep "Import existing Eclipse projects" selected, click Next then Finish.
 ## Building
 The build will show lots of errors.  Don't panic.
 
-1. Expand org.eclipse.triquetrum.target.platform and click on @@triq.target@@ \\
+1. Expand org.eclipse.triquetrum.target.platform and click on "triq.target"
 ![Click on triq.target](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqTarget.png)
 
-2. The target will build ''Not sure of the terminology''.  See the bottom right for the status.  It may take a minute or two to build.
+2. The target will build.  See the bottom right for the status.  It may take a minute or two to build.
 
-3. In trig.target tab, Target Definition pane, click on Set as Target Platform.\\
+3. In trig.target tab, Target Definition pane, click on Set as Target Platform.
 ![Set As Target Platform](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedSetTargetAsPlatform.png)
 
 
