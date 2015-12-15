@@ -1,26 +1,29 @@
 _2015-12-10: This page is under development_
 
 ## Check Out the Repo
-Either run the command from the command line: ``git clone https://github.com/eclipse/triquetrum/``
 
-Or use Eclipse:
+Use Eclipse to check out the repo.
 
-1. Window -> Show View -> Other -> Git -> Git Repository
+1. Install [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/).  Other versions may work.  These instructions were tested using Mars June 2015 under Mac OS X.
 
-2. Click on Clone Repository
+2. Start Eclipse Create a new workspace.  You may need to close the Welcome tab by clicking on the X.
 
-3. Enter the URI ``https://github.com/eclipse/triquetrum/``
+3. Window -> Show View -> Other -> Git -> Git Repository
 
-4. Keep the Master Branch
+4. Click on "Clone a Git repository"
 
-5. Select Finish
+5. Click on "Clone URI", then Next
+
+5. Enter the URI ``https://github.com/eclipse/triquetrum/``
+
+6. In the Branch Selection window, keep the default of the Master branch and click Next.
+
+7. In the Local Destination window, select Finish.
 
 ## Importing Projects
-If you checked out Eclipse from the command line, then in Eclipse, right click on the Package Explorer tab and select Import.
+In the Git Repositories tab, expand the triquetrum tab, right click on Working Directory and select Import Projects.
 
-If you checked out the Git repo from within Eclipse, then in the Git Repositories tab, expand the triquetrum tab, right click on Working Directory and select Import Projects.
-
-Keep Import existing projects selected, click Next then Finish.
+Keep "Import existing Eclipse projects" selected, click Next then Finish.
 
 ## Building
 The build will show lots of errors.  Don't panic.
