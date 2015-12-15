@@ -40,17 +40,17 @@ The build will show lots of errors.  Don't panic.
 ![Set As Target Platform](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriquetrumProduct.png)
 
 5. In the Triquetrum.product tab, click on the validate icon in the upper right.  The icon looks like a lined piece of paper with an check mark.
-[Validate the Triquetrum.product](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTreeValidate.png)
+![Validate the Triquetrum.product](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTreeValidate.png)
 A dialog indicating that no problems were detected should come up.
 
 6. In the Triquetrum.product pane, Overview tab, under Testing, click on Launch an Eclipse Application.  The application should start up.
-[Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedLaunchingTriquetrum.png)
+![Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedLaunchingTriquetrum.png)
 Under Mac OS X, if the application does not start up, see [[#NoClassSWTError | NoClassDefFoundError: org/eclipse/swt/SWTError]] for a possible solution.
 
 ## Running
 The Eclipse Application may show a welcome window, which you can close.
 You will then see a fresh Triquetrum window:
-[Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqFirstWindow.png)
+![Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqFirstWindow.png)
 
 ##Create a Workspace
 Triquetrum is based on a workspace model for projects, so first we create a workspace:
@@ -58,7 +58,7 @@ Triquetrum is based on a workspace model for projects, so first we create a work
 1. Right click on the Project Explorer tab
 
 2. Select New -> Project -> General -> Project
-[Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqNewProject.png)
+![Launching Triquetrum](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqNewProject.png)
 
 3. Click on Next
 
@@ -74,22 +74,22 @@ The next step is to create a workflow:
 1. In the Package Explorer, right click on the newly created workspace
 
 2. Select New -> Other
-[Creating a Workspace](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedNewOther.png)
+![Creating a Workspace](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedNewOther.png)
 
 3. In the Select a wizard dialog, open Worflows and select Triquetrum workflow model
-[Creating a Workspace](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedNewWorkflow.png)
+![Creating a Workspace](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedNewWorkflow.png)
 
 4. Click on Next
 
 5. In the Diagram window, select the Diagram type of Triquetrum workflow (you may need to double click on Triquetrum workflow)
 
 6. In Triquetrum, a tab called newDiagram should appear:
-[The newDiagram tab](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqNewDiagram.png)
+![The newDiagram tab](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqNewDiagram.png)
 
 
 ## Build and Run A Model
 1. Drag a Const, Discard and SDF director from the right side into the newDiagram pane:
-[The newDiagram tab](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedSimpleModel.png)
+![The newDiagram tab](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedSimpleModel.png)
 
 2. Save the model
 
