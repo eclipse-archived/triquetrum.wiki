@@ -29,12 +29,13 @@ Keep "Import existing Eclipse projects" selected, click Next then Finish.
 The build will show lots of errors.  Don't panic.
 
 1. Expand org.eclipse.triquetrum.target.platform and click on @@triq.target@@ \\
-%width=50pct%Attach:ErwinTreeTriqTarget1.png
+![Click on triq.target](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqTarget.png)
 
 2. The target will build ''Not sure of the terminology''.  See the bottom right for the status.  It may take a minute or two to build.
 
 3. In trig.target tab, Target Definition pane, click on Set as Target Platform.\\
-%width=50pct%Attach:ErwinTreeSetTargetAsPlatform.png
+![Set As Target Platform](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedSetTargetAsPlatform.png)
+
 
 4. Under org.eclipse.triquetrum.workflow.editor, click on Triquetrum.product\\
 %width=50pct%Attach:ErwinTreeTriquetrumProduct.png
