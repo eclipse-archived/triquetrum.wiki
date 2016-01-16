@@ -8,7 +8,7 @@ Use Eclipse to check out the repo.
 
 2. Start Eclipse Create a new workspace.  You may need to close the Welcome tab by clicking on the X.
 
-3. Window -> Show View -> Other -> Git -> Git Repository
+3. Window -> Show View -> Other -> Git -> Git Repositories
 
 4. Click on "Clone a Git repository"
 
