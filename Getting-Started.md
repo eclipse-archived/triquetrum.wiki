@@ -115,6 +115,6 @@ The next step is to create a workflow:
 * To change a parameter, double click on the actor and select the parameter:
 ![The newDiagram tab](https://raw.githubusercontent.com/wiki/eclipse/triquetrum/images/GettingStartedTriqEditParameters.png)
 
-FIXME: It looks like the parameter values are not being saved?
+FIXME: There is a problem under Mac OS X where the updated values are ignored, see [Triquetrum Issue #7](https://github.com/eclipse/triquetrum/issues/7).
 
 
